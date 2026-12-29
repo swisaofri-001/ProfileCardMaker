@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/previewRoot"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1E2023">
+
+    <!-- Top title -->
+    <TextView
+        android:id="@+id/previewHeader"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:text="SCREEN 2: PREVIEW"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="#263A44"/>
+
+    <!-- Main content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Profile card -->
+        <LinearLayout
+            android:id="@+id/previewCard"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/preview_card_bg">
+
+            <!-- Profile picture -->
+            <ImageView
+                android:id="@+id/previewImage"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:src="@drawable/profile_avatar"
+                android:scaleType="fitCenter"
+                android:contentDescription="Profile picture"/>
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/tvPreviewName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="JOHN DOE"
+                android:textColor="#FFFFFF"
+                android:textSize="43sp"
+                android:textStyle="bold|italic"/>
+
+            <!-- Role -->
+            <TextView
+                android:id="@+id/tvPreviewRole"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="UX/UI DESIGNER"
+                android:textColor="#FFFFFF"
+                android:textSize="19sp"/>
+
+            <!-- Status title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="STATUS"
+                android:textColor="#BFC6C9"
+                android:textSize="18sp"/>
+
+            <!-- Clickable status -->
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:paddingStart="9dp"
+                android:paddingEnd="9dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="ACTIVE"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:background="@drawable/status_badge_bg"
+                android:clickable="true"
+                android:focusable="true"/>
+
+        </LinearLayout>
+
+        <!-- Space between card and edit -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <!-- Edit button -->
+        <LinearLayout
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="53dp"
+                android:layout_height="53dp"
+                android:gravity="center"
+                android:paddingBottom="4dp"
+                android:text="←"
+                android:textColor="#222222"
+                android:textSize="40sp"
+                android:background="@drawable/edit_circle_bg"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="EDIT"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+
